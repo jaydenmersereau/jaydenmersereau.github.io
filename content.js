@@ -30,7 +30,7 @@ const me = {
   // ─────────── THREE BIG FACTS (dark band) ───────────
   facts: [
     { big: "CAPM",       small: "Project Management Institute, July 2026" },
-    { big: "3.91",       small: "Cumulative GPA" },
+    { big: "3.895",       small: "Cumulative GPA" },
     { big: "April 2028", small: "Expected graduation" },
   ],
 
