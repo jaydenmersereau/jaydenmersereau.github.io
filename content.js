@@ -30,13 +30,13 @@ const me = {
   // ─────────── THREE BIG FACTS (dark band) ───────────
   facts: [
     { big: "CAPM",       small: "Project Management Institute, July 2026" },
-    { big: "3.895",       small: "Cumulative GPA" },
+    { big: "3.888",       small: "Cumulative GPA" },
     { big: "April 2028", small: "Expected graduation" },
   ],
 
   // ─────────── ABOUT (one line per paragraph) ───────────
   about: [
-    "I study business administration at North Central University, where I hold a 3.91 GPA and play collegiate baseball.",
+    "I study business administration at North Central University, where I hold a 3.888 GPA and play collegiate baseball.",
     "My work so far has put me where details and safety count: recording live NCAA statistics, assessing risk on tree crews, and supporting stadium events. I want to bring that same care to a finance or project team.",
   ],
 
@@ -126,7 +126,7 @@ const me = {
     label:  "Sports facility project, fall 2026",
     title:  "Planning a community sports center on a $1 million budget",
     name:   "Northern Light Fellowship Recreation and Activity Center",
-    course: "Facility Design and Programming (SM 437), fall 2026",
+    course: "Facility & Events: Mgmt & Ops (SM 437), fall 2026",
     text:   "I turned an existing steel building into a plan for a 15,000 sq ft church and community sports center. I set the layout, priced every line of the build, and programmed the space seven days a week.",
     stats: [
       { big: "15,000 sq ft", small: "gym, turf, lobby and café" },
