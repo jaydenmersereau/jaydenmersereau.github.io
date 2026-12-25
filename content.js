@@ -21,7 +21,7 @@ const me = {
 
   // Upload a PDF, then put its name here: "resume.pdf". Leave it as "" and the button says View experience instead.
   // The site is public, so use a copy without your phone number and home city.
-  resume: "Jayden_Mersereau_Resume.pdf",
+  resume: "",
 
   // ─────────── CONTACT ───────────
   email:    "jaydenmersereau@gmail.com",
