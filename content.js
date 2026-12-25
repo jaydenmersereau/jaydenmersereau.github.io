@@ -17,7 +17,7 @@ const me = {
 
   // Upload a photo to the images folder, then put its name here: "images/headshot.jpg"
   // Leave it as "" to show your initials.
-  photo: "",
+  photo: "IMG_9304.jpeg",
 
   // Upload a PDF, then put its name here: "resume.pdf". Leave it as "" and the button says View experience instead.
   // The site is public, so use a copy without your phone number and home city.
